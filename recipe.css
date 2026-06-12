@@ -1,0 +1,65 @@
+/*
+  Author: Tikeng Princelin
+  Assignment: CSSE 290 Homework 1 - Recipe Page
+  File: recipe.css - Stylesheet for pie.html (Grandma's Lemon Meringue Pie)
+  Extra Features: #4 (letter-spacing on headings), #5 (tight heading background - inline display)
+*/
+
+/* ── Body ── */
+body {
+  background-color: white;
+  color: #404040;
+  font-family: Georgia, Garamond, serif;
+  font-size: 11pt;
+}
+
+/* ── Links ── */
+a {
+  color: #A4A400;
+}
+
+/* ── All headings ── */
+h1, h2 {
+  color: #A4A400;
+  background-color: #F0F0F0;
+  font-family: "Lucida Sans Unicode", Helvetica, Arial, sans-serif;
+  text-decoration: underline;
+  letter-spacing: 0.25em;  /* Extra feature #4: wide letter spacing */
+}
+
+/* ── Main heading (h1) ── */
+h1 {
+  text-align: center;
+  font-size: 22pt;
+  font-weight: bold;
+  display: block;           /* Extra feature #5: tight background - only behind text */
+}
+
+/* ── Sub-headings (h2) ── */
+h2 {
+  text-align: left;
+  font-size: 18pt;
+  font-weight: normal;
+  display: inline-block;    /* Extra feature #5: tight background - only behind text */
+  width: 100%;
+}
+
+/* ── Abbreviations ── */
+abbr {
+  text-decoration: underline;
+  cursor: help;
+}
+
+/* ── Blockquotes (user comments) ── */
+blockquote {
+  background-color: #FFFFA8;
+  font-style: italic;
+  margin-left: 2em;
+  margin-right: 2em;
+  padding: 0.5em 1em;
+}
+
+/* ── Pre-formatted copyright text ── */
+pre {
+  font-family: monospace;
+}
